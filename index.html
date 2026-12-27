@@ -133,6 +133,9 @@ html:not(.js) .stack{background:var(--p-start) 50%/cover}.ask-r{position:relativ
  .ask-r>.phone{position:absolute;left:clamp(-190px,-12.5vw,-110px);bottom:clamp(24px,7svh,84px);width:372px}
 }
 
+/* short laptop windows: fit the whole text writer on one screen */
+@media(min-width:960px) and (max-height:820px){.ask-l{min-height:max(100svh,600px);padding-top:5vh;padding-bottom:5vh}.ask h2{font-size:clamp(2.6rem,min(5vw,9svh),5rem)}.row label{min-height:48px;font-size:clamp(1.5rem,min(2.6vw,5svh),2.5rem)}.stack{min-height:600px}.ph-log{height:max(142px,calc(100svh - 510px))}.ask-r>.phone{bottom:28px}}
+
 /* visit */
 .visit{background:var(--night);color:#fff}
 .steps{list-style:none;padding:0}.step{position:relative;isolation:isolate;overflow:clip;min-height:92svh;display:flex}
